@@ -50,8 +50,8 @@
     public string FortuneCookie()
     {
         int num = new Random().Next(0, 5);
-        // TODO : Return fortune cookie response based on random number
-        throw new NotImplementedException();
+        return Convert.ToString(num);
+
     }
 
     /// <summary>
