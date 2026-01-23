@@ -71,8 +71,27 @@
     /// <returns>A string response</returns>
     public string Season(int month)
     {
-        // TODO : Return season based on month value
-        throw new NotImplementedException();
+       if (month >= 1 && month <= 3)
+        {
+            return "winter";
+        }
+        else if (month >= 4 && month <= 6)
+        {
+            return "spring";
+        }
+        else if (month >= 7 && month <= 9)
+        {
+            return "summer";
+        }
+        else if (month >= 10 && month <= 12)
+        {
+            return "fall";
+        }
+        else
+        {
+            return "invalid month";
+        }
+
     }
 
     /// <summary>
